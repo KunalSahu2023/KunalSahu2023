@@ -4,7 +4,7 @@
 
 <h3 align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=4000&color=00F7FF&center=true&vCenter=true&width=600&lines=Software+Developer;Java+%7C+DSA+%7C+System+Design;Building+Scalable+Applications" />
+    <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=4000&color=00F7FF&center=true&vCenter=true&width=600&lines=Software+Developer;Java+%7C+DSA+%7C+System+Design+%7C+SpringBoot+%7CSecurity;Building+Scalable+Applications" />
   </a>
 </h3>
 
