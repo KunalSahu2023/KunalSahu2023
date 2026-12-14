@@ -40,7 +40,7 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| [SecureAuth](https://github.com/KunalSahu2023/bill-generation-mobile-app) | JWT authentication with access/refresh tokens, roles, React frontend | Spring Boot, Spring Security, JWT, React |
+| [SecureAuth](https://github.com/KunalSahu2023/JWT-JAVA-REACT) | JWT authentication with access/refresh tokens, roles, React frontend | Spring Boot, Spring Security, JWT, React |
 | [Bill Generator](https://github.com/KunalSahu2023/bill-generation-mobile-app) | Bill/invoice app with local storage | React Native, Expo |
 
 ---
